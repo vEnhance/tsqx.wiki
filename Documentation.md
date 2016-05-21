@@ -4,7 +4,7 @@ TSQX code consists of two parts:
 * Point declarations
 * Drawing commands
 
-Single-line comments start with `//`, multi-line comments start with `/*` and end with `*/`.
+Single-line comments start with `//`, multi-line comments start with `/*` and end with `*/`. To write verbatim Asymptote code, begin the line with `!`.
 
 ### Pairs and paths
 
@@ -106,3 +106,13 @@ Presets:
 * `triangle A B C` assigns to ABC points of an acute triangle, `A = dir 110`, `B = dir 210`, `C = dir 330`.
 * `cyclicquad A B C D` assigns to ABCD points of a cyclic quadrilateral, `A = dir 150`, `B = dir 200`, `C = dir 340`, `D = dir 70`. (other name `quadrilateral A B C D`, though if anyone has any suggestions for non-cyclic quadrilateral points, do contact me)
 * `regular A B C ...` assigns to ABC... points of a regular n-gon, where n is the number of points given. (other name `cyclic A B C...`, if anyone has a better way to generate cyclic n-gons, do contact me)
+
+### Arguments
+
+Command line arguments:
+
+* `--pre`, `-p` adds an Asymptote preamble. The preamble includes importing olympiad and cse5, both of which are important for lots of TSQX functions.
+* `--no-trans`, `-n` temporarily disables transparency. In other words, does not draw the fills for paths.
+* `--size`, `-s` if provided, sets the image size in the preamble. Default size is 8cm.
+* `--soft-label`, `-sl` regular `=` does not dot points, only labels them.
+* `fname` if provided, reads from the designated file rather than stdin.
