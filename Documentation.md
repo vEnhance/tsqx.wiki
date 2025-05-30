@@ -91,5 +91,5 @@ Command line arguments:
 
 * `--pre`, `-p` adds an Asymptote preamble. The preamble includes importing olympiad and cse5, both of which are important for lots of TSQX functions.
 * `--size`, `-s` if provided, sets the image size in the preamble. Default size is 8cm.
-* `--soft-label`, `-sl` regular `=` does not dot points, only labels them.
+* `--soft-label`, `-b` regular `=` does not dot points, only labels them.
 * `fname` if provided, reads from the designated file rather than stdin.
